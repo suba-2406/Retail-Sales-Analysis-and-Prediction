@@ -91,5 +91,4 @@ Random Forest Regressor
 ## Author
 
 Subasree M
-B.Tech CSE (Big Data Analytics)
-SRM Institute of Science and Technology
+
